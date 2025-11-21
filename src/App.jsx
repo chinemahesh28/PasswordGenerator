@@ -72,7 +72,7 @@ function App() {
             onChange={() => setCharacter((prev) => !prev)}
           />
           <label htmlFor="check" className="mx-1">
-            Characters
+            Character
           </label>
         </div>
         <div className="mx-2">
@@ -83,7 +83,7 @@ function App() {
             onChange={() => setNumber((prev) => !prev)}
           />
           <label htmlFor="num" className="mx-1"> 
-            Numbers
+            Number
           </label>
         </div>
       </div>
